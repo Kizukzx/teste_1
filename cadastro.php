@@ -1,3 +1,4 @@
+<h1>ERRO</h1>
 <?php 
 
     include "conexao.php";
@@ -25,3 +26,8 @@
     }
     }
 ?>
+<br> <br>
+<button>
+    <a href="cadastrar.html">voltar</a>
+</button>
+

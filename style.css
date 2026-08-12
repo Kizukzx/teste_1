@@ -1,5 +1,5 @@
 body{
-    background-image: url(mountain-landscape-3840x2160-26973.png);
+    background-image: url(mountain-landscape-3840x2160-26306.jpg);
     background-size: cover;
     color: white;
     font-family: 'Times New Roman', Times, serif;
@@ -9,27 +9,32 @@ body{
     align-items: center;
 }
 form{
-    background-color: gray;
+    background-color: rgba(54, 54, 59, 0.8);
     padding: 20px;
+    width: 40%;
     border-radius: 10px;
-
 }
+
 input{
-    padding: 10px;
     width: 100%;
-    border: none;
-    border-radius: 10px;
-    margin-bottom: 10px;
-
-
-}
-button{
-
     padding: 10px;
     border-radius: 5px;
     border: none;
-    background-color: blue;
+    margin-bottom: 10px;
 }
+
+button{
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(61, 68, 167);
+    height: 40px;
+    width: 100%;
+    color: white;
+    cursor: pointer;
+}
+
 a{
-color: white;
+    color: white;
+    text-decoration: none;
 }
